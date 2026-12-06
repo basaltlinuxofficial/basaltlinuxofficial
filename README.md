@@ -1,77 +1,47 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Engineer+in+Progress;Building+Intelligent+Systems;Python+%7C+ML+%7C+Deep+Learning)
+![Basalt Linux](https://gitlab.com/basaltlinux/basaltlinux/-/raw/main/banner.png)
+
+**Basalt Linux** — a free, open-source Linux distribution based on Debian with the Xfce desktop. Lightweight, beginner-friendly, and made to bring old machines back to life.
+
+[![Website](https://img.shields.io/badge/Website-basaltlinux.gitlab.io-FF5A00?style=for-the-badge)](https://basaltlinux.gitlab.io)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7ZqznvHU3a)
+[![Telegram](https://img.shields.io/badge/Telegram-Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/basaltlinuxofficial)
+[![GitLab](https://img.shields.io/badge/GitLab-Source%20code-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/basalt-linux)
+
+> **If Basalt gave your old machine a second life, your donation helps give the next machine one too.**
 
 </div>
 
----
+![Basalt Linux at a glance](https://gitlab.com/basaltlinux/basaltlinux/-/raw/main/facts.png)
 
-### 🧠 About Me
-```yaml
-Hi there, I'm Qaisar 👋
-role: Aspiring AI/ML Engineer
-focus: Python • Machine Learning • Deep Learning • AI Safety
-currently: Full-stack AI/ML Engineering Program
-goal: Build intelligent systems that matter
-```
+## What lives here
 
----
+This is the official GitHub home of Basalt Linux projects.
 
-### ⚡ Tech Stack
+- **Basalt Linux 1.3** — the current release of the distribution. Source and downloads live on [GitLab](https://gitlab.com/basalt-linux) and [SourceForge](https://sourceforge.net/projects/basalt-linux/).
+- **In the works** — a one-command desktop setup for Arch Linux: a ready-made Hyprland desktop with one-click themes, installed on top of your existing Arch system. No ISO, no reinstall.
 
-<div align="center">
+## Our story
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Basalt is made by one person — Qaisar Rafique, Creator and Developer of Basalt Linux, from Pakistan — who believes a good computer should never be thrown away just because newer software left it behind. What began with one old machine that deserved better is now a complete system, built in the open and given away free: the distribution, its own tools, its themes — all of it.
 
-</div>
+There is no company behind Basalt, and there is no paid version. There is only one promise: Basalt stays free for everyone, forever.
 
----
+## Support Basalt
 
-### 🚀 Current Focus
+Basalt is free, and it will always be free. But free to use is not free to make — it costs time, test hardware, and a lot of late nights. Every contribution, however small, goes directly into keeping Basalt alive and growing. Scan a code, or copy an address:
 
-- 🐍 Python & OOP — Deep fundamentals
-- 📊 Data Analysis — NumPy, Pandas, Visualization
-- 🤖 Machine Learning — Algorithms & Mathematics
-- 🧬 Deep Learning — Neural Networks, CNNs, Transformers
-- 🛡️ AI Safety & Alignment — Building responsibly
+| Bitcoin (BTC) | Tether (USDT · TRC20) |
+| --- | --- |
+| ![Bitcoin QR](https://gitlab.com/basaltlinux/basaltlinux/-/raw/main/qr-btc.png) | ![USDT QR](https://gitlab.com/basaltlinux/basaltlinux/-/raw/main/qr-usdt.png) |
+| `16JzhGfSCJ498C3grmUruV2rnsg9QAuhPh` | `TEcWtr6HDsQvhWKqL88MNqfYHiDi3vgyv3` |
 
----
+Can't donate? Sharing Basalt with someone whose computer is struggling helps just as much.
 
-### 📊 GitHub Stats
+## Links
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=qaisar-ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=qaisar-ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF)
-
-</div>
-
----
-
-### 💡 Philosophy
-
-> *"Build with purpose. Ship with confidence. Learn without limits."*
-
----
-
-### 📫 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qaisar-rafique-ml/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:qaisar.ai.engineer@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=qaisar-ai&color=00D9FF&style=flat-square)
-
-</div>
+- **Website & downloads:** https://basaltlinux.gitlab.io
+- **Source code (main home):** https://gitlab.com/basalt-linux — every component in its own repository
+- **Discord:** https://discord.gg/7ZqznvHU3a
+- **Telegram:** https://t.me/basaltlinuxofficial
